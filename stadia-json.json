@@ -1,0 +1,39 @@
+{  
+"version": 8,  
+"sources": {  
+"osm": {  
+"type": "vector",  
+"url": "https://tiles.stadiamaps.com/vector/alidade_smooth/{z}/{x}/{y}{r}.json?api_key=48c66ca9-581e-4d35-8275-52a416608c59"  
+}  
+},  
+"layers": [  
+{  
+"id": "text__road_ref",  
+"type": "symbol",  
+"layout": {  
+"text-field": "{name:zh}"  
+}  
+},  
+{  
+"id": "text__place_city",  
+"type": "symbol",  
+"layout": {  
+"text-field": "{name:zh}"  
+}  
+},  
+{  
+"id": "text__waterway",  
+"type": "symbol",  
+"layout": {  
+"text-field": "{name:zh}"  
+}  
+},  
+{  
+"id": "text__building",  
+"type": "symbol",  
+"layout": {  
+"text-field": "{name:zh}"  
+}  
+}  
+]  
+}
